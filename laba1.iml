@@ -15,6 +15,8 @@
       <sourceFolder url="file://$MODULE_DIR$/laba5/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/laba6" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/laba6/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/laba7" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/laba7/src" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
